@@ -1,101 +1,90 @@
 [
   {
-    "province": "Northern Cape",
-    "date": "2026-11-30",
-    "municipality_count": 4,
-    "avg_temp_c": 26.62,
-    "max_temp_c": 37.2,
-    "min_temp_c": 16.2,
-    "total_precipitation": 0.0,
-    "avg_windspeed": 19.4,
-    "rainy_municipalities": 0
-  },
-  {
     "province": "Limpopo",
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "municipality_count": 3,
-    "avg_temp_c": 24.61,
-    "max_temp_c": 33.2,
-    "min_temp_c": 15.4,
-    "total_precipitation": 0.3,
-    "avg_windspeed": 20.4,
-    "rainy_municipalities": 3
-  },
-  {
-    "province": "North West",
-    "date": "2026-11-30",
-    "municipality_count": 3,
-    "avg_temp_c": 23.68,
-    "max_temp_c": 33.3,
-    "min_temp_c": 13.4,
-    "total_precipitation": 0.0,
-    "avg_windspeed": 14.5,
-    "rainy_municipalities": 0
-  },
-  {
-    "province": "Free State",
-    "date": "2026-11-30",
-    "municipality_count": 3,
-    "avg_temp_c": 22.85,
-    "max_temp_c": 31.3,
-    "min_temp_c": 12.7,
-    "total_precipitation": 0.0,
-    "avg_windspeed": 17.7,
-    "rainy_municipalities": 0
-  },
-  {
-    "province": "Gauteng",
-    "date": "2026-11-30",
-    "municipality_count": 4,
-    "avg_temp_c": 22.4,
-    "max_temp_c": 30.8,
-    "min_temp_c": 12.9,
-    "total_precipitation": 0.0,
-    "avg_windspeed": 14.7,
-    "rainy_municipalities": 0
-  },
-  {
-    "province": "KwaZulu-Natal",
-    "date": "2026-11-30",
-    "municipality_count": 3,
-    "avg_temp_c": 21.48,
-    "max_temp_c": 29.6,
-    "min_temp_c": 14.3,
-    "total_precipitation": 2.7,
-    "avg_windspeed": 15.1,
-    "rainy_municipalities": 2
-  },
-  {
-    "province": "Mpumalanga",
-    "date": "2026-11-30",
-    "municipality_count": 2,
-    "avg_temp_c": 21.18,
-    "max_temp_c": 28.0,
-    "min_temp_c": 13.1,
-    "total_precipitation": 0.4,
-    "avg_windspeed": 15.6,
-    "rainy_municipalities": 1
-  },
-  {
-    "province": "Eastern Cape",
-    "date": "2026-11-30",
-    "municipality_count": 2,
-    "avg_temp_c": 19.92,
-    "max_temp_c": 23.2,
-    "min_temp_c": 16.2,
-    "total_precipitation": 0.4,
-    "avg_windspeed": 26.4,
-    "rainy_municipalities": 1
-  },
-  {
-    "province": "Western Cape",
-    "date": "2026-11-30",
-    "municipality_count": 3,
-    "avg_temp_c": 19.12,
-    "max_temp_c": 27.0,
-    "min_temp_c": 12.6,
+    "avg_temp_c": 30.43,
+    "max_temp_c": 40.2,
+    "min_temp_c": 19.0,
     "total_precipitation": 0.0,
     "avg_windspeed": 19.1,
     "rainy_municipalities": 0
+  },
+  {
+    "province": "Northern Cape",
+    "date": "2026-12-02",
+    "municipality_count": 4,
+    "avg_temp_c": 28.48,
+    "max_temp_c": 39.4,
+    "min_temp_c": 15.4,
+    "total_precipitation": 0.0,
+    "avg_windspeed": 24.2,
+    "rainy_municipalities": 0
+  },
+  {
+    "province": "North West",
+    "date": "2026-12-02",
+    "municipality_count": 3,
+    "avg_temp_c": 27.82,
+    "max_temp_c": 36.9,
+    "min_temp_c": 18.5,
+    "total_precipitation": 2.0,
+    "avg_windspeed": 17.0,
+    "rainy_municipalities": 3
+  },
+  {
+    "province": "Free State",
+    "date": "2026-12-02",
+    "municipality_count": 2,
+    "avg_temp_c": 26.75,
+    "max_temp_c": 35.6,
+    "min_temp_c": 17.6,
+    "total_precipitation": 0.4,
+    "avg_windspeed": 20.8,
+    "rainy_municipalities": 1
+  },
+  {
+    "province": "Gauteng",
+    "date": "2026-12-02",
+    "municipality_count": 4,
+    "avg_temp_c": 26.61,
+    "max_temp_c": 35.7,
+    "min_temp_c": 19.2,
+    "total_precipitation": 3.5,
+    "avg_windspeed": 17.2,
+    "rainy_municipalities": 4
+  },
+  {
+    "province": "Mpumalanga",
+    "date": "2026-12-02",
+    "municipality_count": 2,
+    "avg_temp_c": 25.6,
+    "max_temp_c": 32.8,
+    "min_temp_c": 18.8,
+    "total_precipitation": 0.2,
+    "avg_windspeed": 14.9,
+    "rainy_municipalities": 1
+  },
+  {
+    "province": "KwaZulu-Natal",
+    "date": "2026-12-02",
+    "municipality_count": 3,
+    "avg_temp_c": 22.62,
+    "max_temp_c": 31.8,
+    "min_temp_c": 16.6,
+    "total_precipitation": 11.0,
+    "avg_windspeed": 15.4,
+    "rainy_municipalities": 3
+  },
+  {
+    "province": "Western Cape",
+    "date": "2026-12-02",
+    "municipality_count": 3,
+    "avg_temp_c": 19.15,
+    "max_temp_c": 25.2,
+    "min_temp_c": 13.7,
+    "total_precipitation": 0.2,
+    "avg_windspeed": 20.1,
+    "rainy_municipalities": 1
   }
 ]
